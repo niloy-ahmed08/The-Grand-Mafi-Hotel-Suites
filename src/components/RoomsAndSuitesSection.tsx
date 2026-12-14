@@ -179,7 +179,7 @@ export const RoomsAndSuitesSection: React.FC<RoomsAndSuitesSectionProps> = ({
                   Standard Suite Rates &amp; Specifications
                 </h3>
                 <p className="text-xs text-[#6A5E52] mt-0.5">
-                  All tariffs include complimentary high-speed Wi-Fi, 24/7 room service, climate AC,
+                  All tariffs include complimentary high-speed Wi-Fi, 24/7 room service, Climate AC,
                   and daily housekeeping.
                 </p>
               </div>
